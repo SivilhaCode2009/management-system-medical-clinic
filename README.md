@@ -1,9 +1,9 @@
 # Sistema de Gestão para Clínica Médica — Clínica Vida Plena
- 
-[English](README.md)
- 
+
 Banco de dados MySQL para uma clínica médica que atende particular e convênios.
- 
+
+Projeto desenvolvido no 1º bimestre do Curso Técnico em Informática, na disciplina de Banco de Dados no 2 ano do ensino médio dos colégios UNIVAP. Primeiro contato com MySQL. 
+
 ## Problema
  
 A clínica usa planilhas e sofre com dados duplicados, divergência de valores e perda de histórico quando alguém sai da equipe. O objetivo é registrar a operação da clínica em um banco de dados relacional.
@@ -44,12 +44,15 @@ O script cria o banco e as tabelas, insere dados fictícios de exemplo e executa
 - Os convênios ainda não têm uma tabela própria.
  
 
+
+
 # Clinic Management System — Clínica Vida Plena
  
-[Português](README.pt-BR.md)
  
 MySQL database for a medical clinic that serves private and health insurance patients.
- 
+
+Built during the 3rd term of the Technical Course in Computer Science, for the Databases class during my 2nd year of high school at UNIVAP. First contact with MySQL.
+
 ## Problem
  
 The clinic relies on spreadsheets and suffers from duplicated data, conflicting amounts and lost history when staff members leave. The goal is to record the clinic’s operation in a relational database.
